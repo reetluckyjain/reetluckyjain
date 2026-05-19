@@ -1,16 +1,24 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Lucky Jain</h1>
+<h3 align="center">🚀 Aspiring Software Engineer | AI Builder</h3>
 
-<!--
-**reetluckyjain/reetluckyjain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Full+Stack+Developer;AI+Enthusiast;Building+Reet+AI;Always+Learning..." />
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💫 About Me
+- 🔭 Working on **Reet AI**
+- 🌱 Learning **AI + Cybersecurity**
+- ⚡ Goal: Become **SDE-2 Level Engineer**
+- 💡 Love building real-world projects
+
+---
+
+### ⚙️ Tech Stack
+```bash
+💻 Languages: JavaScript, Python
+🌐 Frontend: React, HTML, CSS
+🛠 Backend: Node.js, Express
+🧠 AI: OpenAI, LangChain
+🗄 Database: MongoDB
